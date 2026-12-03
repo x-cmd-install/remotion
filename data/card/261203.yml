@@ -1,0 +1,256 @@
+about:
+  description: "🎥      Make videos programmatically with React"
+  license: NOASSERTION
+  homepage: https://remotion.dev
+  head: 8e7b9e9
+  archived: false
+  latestVersion: "v4.0.548"
+  latestRelease: "v4.0.548"
+  latestPrerelease: ""
+  collectedAt: 2026-12-03T00:08:31Z
+timeline:
+  created: 2020-06-23
+  lastCommit: 2026-12-02
+  lastVersion: 2026-11-30
+  lastRelease: 2026-11-30
+  lastPrerelease: 
+popularity:
+  star: 77286
+  watcher: 209
+  fork: 6688
+  release: 707
+  contributor: 475
+  pullRequest: 8899
+  issue: 4546
+language:
+  TypeScript: 58200637
+  Rust: 7091643
+  PHP: 5745252
+  MDX: 4780272
+  JavaScript: 2687382
+  RenderScript: 977259
+  Python: 183065
+  Shell: 179624
+  C: 114307
+  CSS: 103232
+  Go: 69524
+  Ruby: 25162
+  PowerShell: 23631
+  HTML: 15805
+  Dockerfile: 12142
+  C++: 10014
+  Nix: 2460
+  HCL: 1826
+  Rich Text Format: 1361
+  Astro: 686
+  Swift: 210
+  SCSS: 206
+totalBytes: 80225700
+recent:
+  last30d:
+    since: 2026-11-03
+    release: 8
+    mergedPR: 489
+    openPR: 24
+    closedIssue: 131
+    openIssue: 28
+    commit: 1987
+  last60d:
+    since: 2026-10-04
+    release: 16
+    mergedPR: 1101
+    openPR: 26
+    closedIssue: 361
+    openIssue: 47
+    commit: 4223
+  last90d:
+    since: 2026-09-04
+    release: 28
+    mergedPR: 1618
+    openPR: 26
+    closedIssue: 642
+    openIssue: 77
+    commit: 6316
+  last180d:
+    since: 2026-06-06
+    release: 74
+    mergedPR: 3148
+    openPR: 26
+    closedIssue: 1612
+    openIssue: 129
+    commit: 8741
+  last360d:
+    since: 2025-12-08
+    release: 100
+    mergedPR: 4290
+    openPR: 26
+    closedIssue: 2425
+    openIssue: 139
+    commit: 15327
+  last720d:
+    since: 2024-12-13
+    release: 100
+    mergedPR: 5221
+    openPR: 26
+    closedIssue: 2806
+    openIssue: 140
+    commit: 20085
+total:
+  release: 707
+  mergedPR: 8017
+  openPR: 27
+  closedIssue: 4404
+  openIssue: 142
+  commit: 42727
+---
+path: /home/runner/.x-repo/github.com/remotion-dev/remotion
+collectedAt: 2026-12-03T00:12:52Z
+loc:
+  TypeScript:
+    code: 1026597
+    comments: 15903
+    blanks: 66125
+    files: 7025
+  Tsx:
+    code: 485536
+    comments: 4910
+    blanks: 29380
+    files: 3477
+  Rust:
+    code: 118328
+    comments: 226
+    blanks: 2964
+    files: 185
+  JavaScript:
+    code: 86933
+    comments: 9766
+    blanks: 11574
+    files: 304
+  Json:
+    code: 47050
+    comments: 0
+    blanks: 3
+    files: 317
+  Css:
+    code: 4612
+    comments: 85
+    blanks: 666
+    files: 92
+  Python:
+    code: 3622
+    comments: 139
+    blanks: 473
+    files: 25
+  Sh:
+    code: 3014
+    comments: 753
+    blanks: 468
+    files: 28
+  Php:
+    code: 2871
+    comments: 669
+    blanks: 596
+    files: 16
+  Go:
+    code: 1573
+    comments: 75
+    blanks: 221
+    files: 10
+  CHeader:
+    code: 1119
+    comments: 1067
+    blanks: 407
+    files: 3
+  Ruby:
+    code: 655
+    comments: 41
+    blanks: 78
+    files: 17
+  PowerShell:
+    code: 410
+    comments: 58
+    blanks: 26
+    files: 2
+  Dockerfile:
+    code: 366
+    comments: 66
+    blanks: 51
+    files: 9
+  Html:
+    code: 299
+    comments: 1
+    blanks: 0
+    files: 18
+  Toml:
+    code: 262
+    comments: 23
+    blanks: 41
+    files: 20
+  Cpp:
+    code: 240
+    comments: 7
+    blanks: 56
+    files: 1
+  Svg:
+    code: 219
+    comments: 0
+    blanks: 7
+    files: 29
+  Yaml:
+    code: 99
+    comments: 1
+    blanks: 0
+    files: 15
+  Hcl:
+    code: 52
+    comments: 6
+    blanks: 11
+    files: 1
+  Jsx:
+    code: 44
+    comments: 0
+    blanks: 6
+    files: 3
+  Bitbake:
+    code: 39
+    comments: 0
+    blanks: 5
+    files: 1
+  Nix:
+    code: 35
+    comments: 3
+    blanks: 17
+    files: 2
+  Sass:
+    code: 13
+    comments: 0
+    blanks: 2
+    files: 3
+  Xml:
+    code: 11
+    comments: 1
+    blanks: 0
+    files: 2
+  Swift:
+    code: 10
+    comments: 0
+    blanks: 5
+    files: 1
+  Markdown:
+    code: 0
+    comments: 10474
+    blanks: 5074
+    files: 295
+  Text:
+    code: 0
+    comments: 1354
+    blanks: 239
+    files: 19
+total:
+  code: 1787767
+  comments: 45728
+  blanks: 118839
+  files: 11920
+---
+
+---
