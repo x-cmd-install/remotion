@@ -37,22 +37,22 @@ Total: **1,789,633** lines of code across **11344** files in the top 5 languages
 
 ## Popularity
 
-- **Stars**: 77,711 · **Forks**: 6,736 · **Open issues**: 4,560 · **Contributors**: 479
+- **Stars**: 77,895 · **Forks**: 6,759 · **Open issues**: 4,563 · **Contributors**: 479
 
 ## Totals (cumulative)
 
-- **Releases**: 707 · **Merged PRs**: 8048 · **Open PRs**: 36 · **Closed issues**: 4416 · **Open issues**: 144 · **Commits**: 42817
+- **Releases**: 707 · **Merged PRs**: 8048 · **Open PRs**: 39 · **Closed issues**: 4416 · **Open issues**: 147 · **Commits**: 42817
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 8 | 485 | 32 | 117 | 31 | 2077 |
-| last60d | 2026-10-06 | 15 | 1077 | 35 | 353 | 51 | 4313 |
-| 90d | 2026-09-06 | 27 | 1630 | 35 | 638 | 81 | 6406 |
-| last180d | 2026-06-08 | 74 | 3157 | 35 | 1605 | 132 | 8831 |
-| 360d | 2025-12-10 | 100 | 4313 | 35 | 2432 | 141 | 15417 |
-| last720d | 2024-12-15 | 100 | 5251 | 35 | 2818 | 142 | 20146 |
+| 30d | 2026-11-06 | 7 | 467 | 35 | 103 | 32 | 1005 |
+| last60d | 2026-10-07 | 15 | 1042 | 38 | 348 | 52 | 3716 |
+| 90d | 2026-09-07 | 27 | 1604 | 38 | 623 | 84 | 5950 |
+| last180d | 2026-06-09 | 73 | 3142 | 38 | 1594 | 135 | 8639 |
+| 360d | 2025-12-11 | 100 | 4306 | 38 | 2428 | 144 | 15056 |
+| last720d | 2024-12-16 | 100 | 5250 | 38 | 2818 | 145 | 20126 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for remotion lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:26:39Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:27:02Z._
