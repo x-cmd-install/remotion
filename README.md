@@ -14,15 +14,15 @@ x install remotion
 
 ## Code insight
 
-Total: **1,789,633** lines of code across **11344** files in the top 5 languages.
+Total: **1,795,904** lines of code across **11376** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 1,028,742 | 15,923 | 66,309 | 7036 |
-| Tsx | 488,524 | 4,935 | 29,469 | 3501 |
+| TypeScript | 1,033,164 | 15,989 | 66,776 | 7062 |
+| Tsx | 490,109 | 4,937 | 29,558 | 3504 |
 | Rust | 118,328 | 226 | 2,964 | 185 |
-| JavaScript | 86,944 | 9,766 | 11,574 | 304 |
-| Json | 47,349 | 0 | 3 | 318 |
+| JavaScript | 86,960 | 9,768 | 11,577 | 305 |
+| Json | 47,497 | 0 | 3 | 320 |
 
 ## Source
 
@@ -32,27 +32,27 @@ Total: **1,789,633** lines of code across **11344** files in the top 5 languages
 
 ## Release
 
-- **Latest**: `v4.0.548` (2026-11-30)
-- **Last commit**: 2026-12-05
+- **Latest**: `v4.0.549` (2026-12-07)
+- **Last commit**: 2026-12-08
 
 ## Popularity
 
-- **Stars**: 77,895 · **Forks**: 6,759 · **Open issues**: 4,563 · **Contributors**: 479
+- **Stars**: 78,352 · **Forks**: 6,819 · **Open issues**: 4,571 · **Contributors**: 482
 
 ## Totals (cumulative)
 
-- **Releases**: 707 · **Merged PRs**: 8048 · **Open PRs**: 39 · **Closed issues**: 4416 · **Open issues**: 147 · **Commits**: 42817
+- **Releases**: 708 · **Merged PRs**: 8075 · **Open PRs**: 32 · **Closed issues**: 4423 · **Open issues**: 148 · **Commits**: 42953
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 7 | 467 | 35 | 103 | 32 | 1005 |
-| last60d | 2026-10-07 | 15 | 1042 | 38 | 348 | 52 | 3716 |
-| 90d | 2026-09-07 | 27 | 1604 | 38 | 623 | 84 | 5950 |
-| last180d | 2026-06-09 | 73 | 3142 | 38 | 1594 | 135 | 8639 |
-| 360d | 2025-12-11 | 100 | 4306 | 38 | 2428 | 144 | 15056 |
-| last720d | 2024-12-16 | 100 | 5250 | 38 | 2818 | 145 | 20126 |
+| 30d | 2026-11-08 | 8 | 456 | 28 | 90 | 34 | 1143 |
+| last60d | 2026-10-09 | 15 | 1007 | 30 | 340 | 55 | 3854 |
+| 90d | 2026-09-09 | 27 | 1589 | 31 | 617 | 84 | 6088 |
+| last180d | 2026-06-11 | 73 | 3146 | 31 | 1576 | 136 | 8777 |
+| 360d | 2025-12-13 | 100 | 4323 | 31 | 2434 | 145 | 15194 |
+| last720d | 2024-12-18 | 100 | 5274 | 31 | 2823 | 146 | 20248 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for remotion lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:27:02Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:22:57Z._
