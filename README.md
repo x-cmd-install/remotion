@@ -37,22 +37,22 @@ Total: **1,860,064** lines of code across **11603** files in the top 5 languages
 
 ## Popularity
 
-- **Stars**: 80,429 · **Forks**: 7,082 · **Open issues**: 4,857 · **Contributors**: 490
+- **Stars**: 80,605 · **Forks**: 7,109 · **Open issues**: 4,877 · **Contributors**: 490
 
 ## Totals (cumulative)
 
-- **Releases**: 709 · **Merged PRs**: 8341 · **Open PRs**: 56 · **Closed issues**: 4602 · **Open issues**: 255 · **Commits**: 44675
+- **Releases**: 709 · **Merged PRs**: 8341 · **Open PRs**: 83 · **Closed issues**: 4602 · **Open issues**: 275 · **Commits**: 44675
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 5 | 413 | 50 | 199 | 139 | 2115 |
-| last60d | 2026-10-21 | 13 | 1028 | 54 | 468 | 159 | 4677 |
-| 90d | 2026-09-21 | 24 | 1691 | 55 | 709 | 181 | 6678 |
-| last180d | 2026-06-23 | 68 | 3261 | 55 | 1626 | 240 | 10328 |
-| 360d | 2025-12-25 | 100 | 4552 | 55 | 2598 | 252 | 16664 |
-| last720d | 2024-12-30 | 100 | 5513 | 55 | 2992 | 253 | 21826 |
+| 30d | 2026-11-21 | 5 | 411 | 76 | 198 | 158 | 2115 |
+| last60d | 2026-10-22 | 13 | 1000 | 81 | 467 | 179 | 4677 |
+| 90d | 2026-09-22 | 24 | 1658 | 82 | 698 | 201 | 6678 |
+| last180d | 2026-06-24 | 68 | 3258 | 82 | 1624 | 260 | 10328 |
+| 360d | 2025-12-26 | 100 | 4552 | 82 | 2598 | 272 | 16664 |
+| last720d | 2024-12-31 | 100 | 5509 | 82 | 2992 | 273 | 21825 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for remotion lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:27:17Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:00:14Z._
