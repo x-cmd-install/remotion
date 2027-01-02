@@ -33,26 +33,26 @@ Total: **1,896,493** lines of code across **11843** files in the top 5 languages
 ## Release
 
 - **Latest**: `v4.0.553` (2026-12-30)
-- **Last commit**: 2026-12-31
+- **Last commit**: 2027-01-01
 
 ## Popularity
 
-- **Stars**: 82,816 · **Forks**: 7,416 · **Open issues**: 5,150 · **Contributors**: 505
+- **Stars**: 82,978 · **Forks**: 7,445 · **Open issues**: 5,151 · **Contributors**: 505
 
 ## Totals (cumulative)
 
-- **Releases**: 712 · **Merged PRs**: 8654 · **Open PRs**: 42 · **Closed issues**: 4905 · **Open issues**: 245 · **Commits**: 46578
+- **Releases**: 712 · **Merged PRs**: 8655 · **Open PRs**: 45 · **Closed issues**: 4905 · **Open issues**: 246 · **Commits**: 46580
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 5 | 610 | 35 | 464 | 128 | 3736 |
-| last60d | 2026-11-02 | 14 | 1134 | 39 | 630 | 144 | 6041 |
-| 90d | 2026-10-03 | 21 | 1737 | 41 | 854 | 159 | 8345 |
-| last180d | 2026-07-05 | 69 | 3502 | 41 | 1896 | 230 | 12161 |
-| 360d | 2026-01-06 | 100 | 4799 | 41 | 2856 | 242 | 18282 |
-| last720d | 2025-01-11 | 100 | 5800 | 41 | 3283 | 243 | 23571 |
+| 30d | 2026-12-03 | 5 | 592 | 38 | 461 | 128 | 3738 |
+| last60d | 2026-11-03 | 13 | 1124 | 42 | 621 | 143 | 6043 |
+| 90d | 2026-10-04 | 21 | 1736 | 44 | 853 | 160 | 8347 |
+| last180d | 2026-07-06 | 69 | 3483 | 44 | 1861 | 230 | 12163 |
+| 360d | 2026-01-07 | 100 | 4794 | 44 | 2855 | 243 | 18284 |
+| last720d | 2025-01-12 | 100 | 5799 | 44 | 3282 | 244 | 23555 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for remotion lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:24:02Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:06:23Z._
