@@ -2,26 +2,26 @@ about:
   description: "🎥      Make videos programmatically with React"
   license: NOASSERTION
   homepage: https://remotion.dev
-  head: 6284293
+  head: 9c312d8
   archived: false
   latestVersion: "v4.0.553"
   latestRelease: "v4.0.553"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:20:48Z
+  collectedAt: 2027-01-02T06:51:47Z
 timeline:
   created: 2020-06-23
-  lastCommit: 2026-12-31
+  lastCommit: 2027-01-01
   lastVersion: 2026-12-30
   lastRelease: 2026-12-30
   lastPrerelease: 
 popularity:
-  star: 82816
+  star: 82978
   watcher: 221
-  fork: 7416
+  fork: 7445
   release: 712
   contributor: 505
-  pullRequest: 9695
-  issue: 5150
+  pullRequest: 9700
+  issue: 5151
 language:
   TypeScript: 62496877
   PHP: 5745504
@@ -48,63 +48,63 @@ language:
 totalBytes: 85207958
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 5
-    mergedPR: 610
-    openPR: 35
-    closedIssue: 464
+    mergedPR: 592
+    openPR: 38
+    closedIssue: 461
     openIssue: 128
-    commit: 3736
+    commit: 3738
   last60d:
-    since: 2026-11-02
-    release: 14
-    mergedPR: 1134
-    openPR: 39
-    closedIssue: 630
-    openIssue: 144
-    commit: 6041
+    since: 2026-11-03
+    release: 13
+    mergedPR: 1124
+    openPR: 42
+    closedIssue: 621
+    openIssue: 143
+    commit: 6043
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 21
-    mergedPR: 1737
-    openPR: 41
-    closedIssue: 854
-    openIssue: 159
-    commit: 8345
+    mergedPR: 1736
+    openPR: 44
+    closedIssue: 853
+    openIssue: 160
+    commit: 8347
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 69
-    mergedPR: 3502
-    openPR: 41
-    closedIssue: 1896
+    mergedPR: 3483
+    openPR: 44
+    closedIssue: 1861
     openIssue: 230
-    commit: 12161
+    commit: 12163
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 100
-    mergedPR: 4799
-    openPR: 41
-    closedIssue: 2856
-    openIssue: 242
-    commit: 18282
-  last720d:
-    since: 2025-01-11
-    release: 100
-    mergedPR: 5800
-    openPR: 41
-    closedIssue: 3283
+    mergedPR: 4794
+    openPR: 44
+    closedIssue: 2855
     openIssue: 243
-    commit: 23571
+    commit: 18284
+  last720d:
+    since: 2025-01-12
+    release: 100
+    mergedPR: 5799
+    openPR: 44
+    closedIssue: 3282
+    openIssue: 244
+    commit: 23555
 total:
   release: 712
-  mergedPR: 8654
-  openPR: 42
+  mergedPR: 8655
+  openPR: 45
   closedIssue: 4905
-  openIssue: 245
-  commit: 46578
+  openIssue: 246
+  commit: 46580
 ---
 path: /home/runner/.x-repo/github.com/remotion-dev/remotion
-collectedAt: 2027-01-01T07:23:53Z
+collectedAt: 2027-01-02T07:05:32Z
 loc:
   TypeScript:
     code: 1111521
